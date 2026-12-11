@@ -444,12 +444,14 @@ var PANEL = {
 					pts.Controls.Lighting.landingLightL.setValue(1);
 					pts.Controls.Lighting.landingLightN.setValue(1);
 					pts.Controls.Lighting.landingLightR.setValue(1);
-				} else {
+				} else if (!inAir) {
 					pts.Controls.Lighting.landingLightN.setValue(1); # Just until the physical switches are implemented
 					#pts.Controls.Lighting.landingLightL.setValue(0.5);
 					#pts.Controls.Lighting.landingLightN.setValue(0.5);
 					#pts.Controls.Lighting.landingLightR.setValue(0.5);
 				}
+				
+				if (inAir) pts.Controls.Lighting.strobeLights.setBoolValue(1);
 				
 				settimer(func() {
 					if (!me.stop) {
