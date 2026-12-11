@@ -55,7 +55,7 @@ var SYSTEM = {
 		else spinningT.stop();
 		OPTIONS.read();
 		
-		# Now lets let all the analog gauges go to the right place
+		# Now lets let all the analog gauges go to the right place (not needed for in air start)
 		if (!me.inAir) me.autoConfigRunning.setBoolValue(1);
 	},
 	finalInit: func() {
