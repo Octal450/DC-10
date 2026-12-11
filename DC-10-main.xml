@@ -588,7 +588,7 @@
 		</fcc>
 		<flight n="0">
 			<dial-a-flap type="double">15</dial-a-flap> <!-- Rounded in dc-10-fcc.xml -->
-			<elevator-trim type="double">-0.2</elevator-trim> <!-- About 3.0ANU -->
+			<elevator-trim type="double">-0.2</elevator-trim> <!-- About 3ANU -->
 			<elevator-trim-lever type="int">0</elevator-trim-lever>
 			<flaps-output type="double">0</flaps-output>
 			<slats type="double">0</slats>
