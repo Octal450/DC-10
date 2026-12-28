@@ -248,6 +248,7 @@
 				<float n="25" alias="/gear/gear[4]/rollspeed-ms"/> <!-- Dummy gear -->
 				<float n="26" alias="/gear/gear[5]/rollspeed-ms"/> <!-- Dummy gear -->
 			</generic>
+			<visibility-range-nm type="int">130</visibility-range-nm>
 		</multiplay>
 		<rating>
 			<FDM type="int">5</FDM>
