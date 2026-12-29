@@ -101,6 +101,9 @@ Simulation:
 * Keyboard Mode: Maps flight controls to number pad and number rows instead of view shortcuts.
 * Open When FlightGear Starts: Opens the Aircraft Configuration Center automatically when FlightGear starts.
 * Separate Tiller Axis: Separates the tiller from the rudder and maps it to /controls/gear/steering.
+
+Panel Configuration:
+* AvVance EIDS Equipped: Equips the aircraft with the electronic engine instruments.
 </text>
 
 </PropertyList>
