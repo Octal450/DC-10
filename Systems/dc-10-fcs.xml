@@ -637,9 +637,9 @@
 		
 		<pure_gain name="/systems/fcs/stabilizer/cmd-deg">
 			<input>/controls/flight/elevator-trim</input>
-			<gain>15</gain>
+			<gain>15.5</gain>
 			<clipto>
-				<min>-15</min>
+				<min>-15.5</min>
 				<max>1</max>
 			</clipto>
 		</pure_gain>

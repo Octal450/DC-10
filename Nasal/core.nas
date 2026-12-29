@@ -311,13 +311,13 @@ controls.elevatorTrim = func(d) {
 		fgs.ITAF.ap2Master(0);
 	}
 	if (systems.HYDRAULICS.Psi.sys1.getValue() >= 2200 or systems.HYDRAULICS.Psi.sys3.getValue() >= 2200) {
-		slewProp("/controls/flight/elevator-trim", d * 0.0193548); # 0.0162 is the rate in JSB normalized (0.3 / 15.5)
+		slewProp("/controls/flight/elevator-trim", d * (0.3 / 15.5));
 	}
 }
 
 setlistener("/controls/flight/elevator-trim", func() {
-	if (pts.Controls.Flight.elevatorTrim.getValue() > 0.066667) {
-		pts.Controls.Flight.elevatorTrim.setValue(0.066667);
+	if (pts.Controls.Flight.elevatorTrim.getValue() > 0.064516) {
+		pts.Controls.Flight.elevatorTrim.setValue(0.064516);
 	}
 }, 0, 0);
 
