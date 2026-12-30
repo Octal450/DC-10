@@ -109,7 +109,6 @@ setlistener("/systems/load-manager/weight-p[2]", func() {
 	LoadManager.updatePax(2);
 }, 0, 0);
 
-
 # SimBrief Import Add-On Support
 globals.simbriefFuelCallback = func(blockFuel) {
 	if (LoadManager.series10) {
