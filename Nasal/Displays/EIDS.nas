@@ -1,5 +1,5 @@
 # McDonnell Douglas DC-10 AvVance EIDS
-# Copyright (c) 2026 Josh Davidson (Octal450)
+# Copyright (c) 2027 Josh Davidson (Octal450)
 
 var display = nil;
 var ge = nil;

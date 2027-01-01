@@ -1,5 +1,5 @@
 # McDonnell Douglas DC-10 Electrical
-# Copyright (c) 2026 Josh Davidson (Octal450)
+# Copyright (c) 2027 Josh Davidson (Octal450)
 
 var ELECTRICAL = {
 	Bus: {

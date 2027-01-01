@@ -1,5 +1,5 @@
 # McDonnell Douglas DC-10 DU Controller
-# Copyright (c) 2026 Josh Davidson (Octal450)
+# Copyright (c) 2027 Josh Davidson (Octal450)
 # This controls the DU's in an efficient and synchronized way
 
 var DUController = {
